@@ -1,0 +1,23 @@
+# Build directory
+build/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled binaries
+*.exe
+*.out
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
